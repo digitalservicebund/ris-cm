@@ -143,6 +143,12 @@ jobs:
       - name: Sign the published Docker image
         run: cosign sign --yes ${{ env.CONTAINER_REGISTRY }}/${{ env.CONTAINER_IMAGE_NAME }}:${{ env.CONTAINER_IMAGE_VERSION }}
 
+      - name: Cleanup previous vulnerability attestations
+        uses: digitalservicebund/cleanup-vulnerability-attestations@b96c0e1f0e665320846a4b26d38e33843873a9d6 # v1.1.0
+        with:
+          image-name: ${{ env.CONTAINER_IMAGE_NAME }}
+          image-tag: ${{ env.CONTAINER_IMAGE_VERSION }}
+
       - name: Attest the vulnerability scan
         run: cosign attest --yes --replace --predicate ${{ env.PACKAGE_NAME }}-vulnerabilities.json --type vuln ${{ env.CONTAINER_REGISTRY }}/${{ env.CONTAINER_IMAGE_NAME }}:${{ env.CONTAINER_IMAGE_VERSION }}
 
