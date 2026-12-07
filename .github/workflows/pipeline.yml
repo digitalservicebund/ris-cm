@@ -214,7 +214,7 @@ jobs:
           name: license-reports
           path: tmp/license-reports/
       - name: Frontend license report - git add report
-        uses: digitalservicebund/add-ris-report@31a248ea368f94bfa3a012da3c202bcc6be2debe
+        uses: digitalservicebund/add-ris-report@2e053ee44858cb9d29768c419190db30a234d744
         with:
           filePath: tmp/license-reports/license-report.csv
           destinationDir: licence-reports/frontend/ris-cm
@@ -222,7 +222,7 @@ jobs:
           BUCKET_SECRET_ACCESS_KEY: ${{ secrets.REPORTS_BUCKET_SECRET_ACCESS_KEY }}
       # ADRs
       - name: add ADRs to report
-        uses: digitalservicebund/add-ris-report@31a248ea368f94bfa3a012da3c202bcc6be2debe
+        uses: digitalservicebund/add-ris-report@2e053ee44858cb9d29768c419190db30a234d744
         with:
           filePath: tmp/adr-source
           destinationDir: adr/ris-cm
@@ -237,7 +237,7 @@ jobs:
           name: e2e-test-report-chromium
           path: tmp/e2e-test-report/
       - name: E2E test reports - git add report
-        uses: digitalservicebund/add-ris-report@31a248ea368f94bfa3a012da3c202bcc6be2debe
+        uses: digitalservicebund/add-ris-report@2e053ee44858cb9d29768c419190db30a234d744
         with:
           filePath: tmp/e2e-test-report/
           destinationDir: test-reports/ris-cm/e2e-tests
@@ -251,7 +251,7 @@ jobs:
           name: a11y-test-report-chromium
           path: tmp/a11y-test-report/
       - name: A11y test reports - git add report
-        uses: digitalservicebund/add-ris-report@31a248ea368f94bfa3a012da3c202bcc6be2debe
+        uses: digitalservicebund/add-ris-report@2e053ee44858cb9d29768c419190db30a234d744
         with:
           filePath: tmp/a11y-test-report/
           destinationDir: test-reports/ris-cm/a11y-tests
@@ -265,7 +265,7 @@ jobs:
           name: unit-test-report
           path: tmp/unit-test-report
       - name: unit test report - git add report
-        uses: digitalservicebund/add-ris-report@31a248ea368f94bfa3a012da3c202bcc6be2debe
+        uses: digitalservicebund/add-ris-report@2e053ee44858cb9d29768c419190db30a234d744
         with:
           filePath: tmp/unit-test-report
           destinationDir: test-reports/ris-cm/unit-tests
