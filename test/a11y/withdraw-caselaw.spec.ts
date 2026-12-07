@@ -28,12 +28,14 @@ test.describe("basic a11y test (withdraw caselaw)", () => {
           body: JSON.stringify(mockDocument),
         }),
     )
-    await page.route(`${PORTAL_BASE_URL}/v1/case-law/KORE123456789`, (route) =>
-      route.fulfill({
-        status: 200,
-        contentType: "application/json",
-        body: JSON.stringify(mockPortalDocument),
-      }),
+    await page.route(
+      `${PORTAL_BASE_URL}/v1/rechtsprechung/KORE123456789`,
+      (route) =>
+        route.fulfill({
+          status: 200,
+          contentType: "application/json",
+          body: JSON.stringify(mockPortalDocument),
+        }),
     )
 
     await page.goto(
@@ -45,7 +47,9 @@ test.describe("basic a11y test (withdraw caselaw)", () => {
 
   test("simple accessibility run", async ({ page }) => {
     await checkA11y(page)
-    await page.getByRole("button", { name: "Zurückziehen" }).click()
+    await page
+      .getByRole("button", { name: "Zurückziehen", exact: true })
+      .click()
     await checkA11y(page)
   })
 
@@ -60,7 +64,9 @@ test.describe("basic a11y test (withdraw caselaw)", () => {
         },
       },
     })
-    await page.getByRole("button", { name: "Zurückziehen" }).click()
+    await page
+      .getByRole("button", { name: "Zurückziehen", exact: true })
+      .click()
     await checkA11y(page, undefined, {
       axeOptions: {
         runOnly: {

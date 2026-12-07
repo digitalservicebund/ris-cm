@@ -40,19 +40,23 @@ test.describe("basic a11y test (withdraw caselaw)", () => {
         body: "WITHDRAWN",
       }),
     )
-    await page.route(`${PORTAL_BASE_URL}/v1/case-law/KORE123456789`, (route) =>
-      route.fulfill({
-        status: 200,
-        contentType: "application/json",
-        body: JSON.stringify(mockPortalDocument),
-      }),
+    await page.route(
+      `${PORTAL_BASE_URL}/v1/rechtsprechung/KORE123456789`,
+      (route) =>
+        route.fulfill({
+          status: 200,
+          contentType: "application/json",
+          body: JSON.stringify(mockPortalDocument),
+        }),
     )
 
     await page.goto(
       "/zurueckziehen/rechtsprechung?dokumentnummer=KORE123456789",
     )
     await injectAxe(page)
-    await page.getByRole("button", { name: "Zurückziehen" }).click()
+    await page
+      .getByRole("button", { name: "Zurückziehen", exact: true })
+      .click()
     await page.getByRole("button", { name: "Dokument zurückziehen" }).click()
   })
 
