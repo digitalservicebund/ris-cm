@@ -8,6 +8,8 @@ updates:
       interval: "daily"
     cooldown:
       default-days: 3
+      exclude:
+        - "@digitalservicebund/*"
     groups:
       all-frontend-non-major-dependencies:
         update-types:
@@ -26,6 +28,8 @@ updates:
       interval: "daily"
     cooldown:
       default-days: 3
+      exclude:
+        - "digitalservicebund/*"
     groups:
       all-github-actions-non-major-dependencies:
         update-types:
@@ -37,3 +41,6 @@ updates:
       interval: daily
     cooldown:
       default-days: 3
+      exclude:
+        - "chainguard/*"
+        - "digitalservicebund/*"
