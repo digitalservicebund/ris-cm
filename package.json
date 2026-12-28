@@ -27,7 +27,7 @@
     "check": "npm run typecheck && npm run style:check && npm test && npm run test:e2e && npm run test:a11y"
   },
   "dependencies": {
-    "@sentry/vue": "^11.28.0",
+    "@sentry/vue": "^11.29.0",
     "@tailwindcss/postcss": "^4.3.5",
     "@vueuse/core": "^15.1.0",
     "keycloak-js": "^26.2.5",
@@ -38,7 +38,7 @@
     "@iconify-json/ic": "^1.2.4",
     "@playwright-testing-library/test": "^4.5.0",
     "@playwright/test": "^1.66.1",
-    "@sentry/vite-plugin": "^11.28.0",
+    "@sentry/vite-plugin": "^11.29.0",
     "@testing-library/dom": "^10.4.2",
     "@testing-library/jest-dom": "^8.0.0",
     "@testing-library/user-event": "^14.6.15",
@@ -51,7 +51,7 @@
     "axe-playwright": "^2.2.2",
     "jsdom": "^31.3.0",
     "license-checker-rseidelsohn": "^5.0.1",
-    "oxlint": "^1.98.0",
+    "oxlint": "^1.99.0",
     "playwright": "^1.58.2",
     "postcss": "^8.5.35",
     "prettier": "3.10.3",
@@ -60,9 +60,9 @@
     "ts-node": "^10.9.2",
     "typescript": "^6.0.3",
     "unplugin-icons": "^24.0.1",
-    "vite": "^8.4.4",
+    "vite": "^8.4.5",
     "vitest": "^5.0.1",
-    "vue-tsc": "^3.4.3"
+    "vue-tsc": "^3.4.4"
   },
   "overrides": {
     "brace-expansion": "2.1.6"
