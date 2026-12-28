@@ -32,7 +32,7 @@
     "@vueuse/core": "^15.1.0",
     "keycloak-js": "^26.2.5",
     "vue": "^3.5.48",
-    "vue-router": "^5.7.6"
+    "vue-router": "^5.7.7"
   },
   "devDependencies": {
     "@iconify-json/ic": "^1.2.4",
@@ -60,7 +60,7 @@
     "ts-node": "^10.9.2",
     "typescript": "^6.0.3",
     "unplugin-icons": "^24.0.1",
-    "vite": "^8.4.5",
+    "vite": "^8.4.6",
     "vitest": "^5.0.1",
     "vue-tsc": "^3.4.4"
   },
